@@ -67,3 +67,9 @@ El diseño completo de enemigos por zona está en [BESTIARIO.md](BESTIARIO.md).
 - Las skins se consiguen subiendo de nivel, bajando pisos, venciendo mini jefes y jefes, juntando almas o comprándolas con oro
 - **Nuevas ranuras de escudo y anillo**, además de arma, armadura y accesorio
 - **Cada objeto con diseño propio** según su forma, nivel/rareza/material y habilidad/elemento: fuego con llamas, hielo con cristales, rayo con chispas, sagrado con halo, oscuro, cósmico… y el equipo se ve puesto en el héroe en combate
+
+## Novedades: pantalla principal limpia y apartados
+
+- Arreglada la pantalla en negro al entrar a pantalla completa: el juego remide el tamaño real tras girar o entrar/salir de pantalla completa, solo rota cuando el teléfono está en vertical y tiene botón «⛶ Salir» siempre accesible
+- **Pantalla principal limpia**: solo HUD esencial, arena y acciones de combate, con botón «☰ Menú»
+- Equipamiento, Skins, Tienda, Almas, Bestiario, Mapa y Logros viven cada uno en su propio apartado a pantalla completa horizontal, con «← Volver al juego»
