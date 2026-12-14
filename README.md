@@ -42,3 +42,12 @@ El diseño completo de enemigos por zona está en [BESTIARIO.md](BESTIARIO.md).
 - **16 logros** y estadísticas completas
 - Críticos con partículas, sacudida de pantalla, partículas ambientales por zona, pantalla de victoria de jefe y sonidos retro con botón de silencio
 - El Bestiario creció a **131 especies** incluyendo a los jefes
+
+## Novedades: almas, objetos con habilidades y mini jefes
+
+- **Sistema de almas**: al derrotar enemigos caen almas con nombre propio (Alma de Esqueleto, Alma de Slime, Alma del Rey Esqueleto…) en 5 niveles de rareza: Común, Raro, Épico, Legendario y **Ultra Mega Galáctico**, con aura cósmica animada y anuncio especial cuando cae la máxima
+- Pestaña **Almas** con colección, conteo y filtro por rareza: equipar hasta 3 almas suma bonos de ataque, defensa, vida, maná, crítico, oro y XP; fusionar 5 almas de una rareza crea una de la siguiente, y liberar almas da oro
+- **Armaduras y objetos con habilidades**: armas, armaduras y accesorios dan habilidades pasivas (robo de vida, espinas, regeneración, escudo, esquiva, más crítico, oro/XP extra…) y habilidades activas propias en combate, en 5 rarezas hasta Ultra Mega Galáctico, con conjuntos de equipo que dan bonos por llevar 2 o 3 piezas
+- **Mini jefes** cada 5 pisos (5, 15, 25… 95) y jefes de zona con **mucha vida**, barra grande, furia al bajar del 50% y botín garantizado de almas y objetos con habilidades
+- **Combate totalmente animado**: tajos físicos, proyectiles mágicos que viajan hasta el objetivo, carga de energía, críticos con destello, curación, escudos y enemigos que atacan según su rol
+- **Música chiptune retro** con temas de exploración, combate y jefes, y botones separados para música y efectos de sonido
