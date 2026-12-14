@@ -51,3 +51,11 @@ El diseño completo de enemigos por zona está en [BESTIARIO.md](BESTIARIO.md).
 - **Mini jefes** cada 5 pisos (5, 15, 25… 95) y jefes de zona con **mucha vida**, barra grande, furia al bajar del 50% y botín garantizado de almas y objetos con habilidades
 - **Combate totalmente animado**: tajos físicos, proyectiles mágicos que viajan hasta el objetivo, carga de energía, críticos con destello, curación, escudos y enemigos que atacan según su rol
 - **Música chiptune retro** con temas de exploración, combate y jefes, y botones separados para música y efectos de sonido
+
+## Novedades: formato horizontal y nuevo aspecto
+
+- **Juego en horizontal**: arena panorámica ancha con el héroe a la izquierda, enemigos grandes a la derecha, panel lateral y barra de acciones inferior; en móvil vertical sigue jugable con aviso de girar el teléfono
+- **Personajes y enemigos redibujados**: sprites más grandes y detallados, con sombreado, contorno, brillos, mejillas, ojos brillantes y rasgos por especie y variante, para que tengan personalidad
+- **6 skins desbloqueables del héroe**: Caballero, Mago Estelar, Pícaro, Paladín Dorado, Corrupto y Ultra Mega Galáctico, elegibles en Equipo y guardadas en la partida
+- **Animaciones tipo pincelada, no de sticker**: anticipación, squash & stretch, arco de tajo con estela luminosa, carga mágica orbital, proyectil con estela, anillo de impacto, retroceso inclinado e idle con respiración, rebote y flotación por especie
+- **Fondo propio para cada zona**: las 10 zonas tienen su fondo panorámico en capas con parallax y partículas ambientales, de las criptas de las Catacumbas al Corazón del Abismo latiendo
