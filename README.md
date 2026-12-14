@@ -62,7 +62,7 @@ El diseño completo de enemigos por zona está en [BESTIARIO.md](BESTIARIO.md).
 
 ## Novedades: pantalla completa, 138 skins y objetos con diseño propio
 
-- **Horizontal a pantalla completa de verdad**: si el teléfono está en vertical, el juego se gira solo dentro de la pantalla y ocupa todo el espacio sin franjas; el botón «⛶ Pantalla completa» intenta además bloquear la pantalla en horizontal cuando el navegador lo permite
+- **Horizontal ocupando toda la pantalla**: si el teléfono está en vertical, el juego se gira solo dentro de la pantalla y ocupa todo el espacio sin franjas; el botón «⛶ Ampliar/Reducir» da más espacio a la arena de forma segura, sin pantalla completa nativa (que congelaba el juego en Android)
 - **138 skins del héroe**: demonios, ángeles, dioses, caballeros, magos, sombras, bestias, no-muertos, elementales, leyendas, futuro y cósmicos, con galería, buscador, filtros por familia y rareza y contador de colección
 - Las skins se consiguen subiendo de nivel, bajando pisos, venciendo mini jefes y jefes, juntando almas o comprándolas con oro
 - **Nuevas ranuras de escudo y anillo**, además de arma, armadura y accesorio
@@ -70,6 +70,6 @@ El diseño completo de enemigos por zona está en [BESTIARIO.md](BESTIARIO.md).
 
 ## Novedades: pantalla principal limpia y apartados
 
-- Arreglada la pantalla en negro al entrar a pantalla completa: el juego remide el tamaño real tras girar o entrar/salir de pantalla completa, solo rota cuando el teléfono está en vertical y tiene botón «⛶ Salir» siempre accesible
+- Arreglados la pantalla en negro y el congelamiento al ampliar: se eliminó la pantalla completa nativa y el bloqueo de orientación, el juego solo rota cuando el teléfono está en vertical y la distribución de combate quedó por zonas, con el héroe grande a la izquierda parado sobre el suelo de la zona, enemigos separados a la derecha, centro despejado y habilidades en su franja inferior
 - **Pantalla principal limpia**: solo HUD esencial, arena y acciones de combate, con botón «☰ Menú»
 - Equipamiento, Skins, Tienda, Almas, Bestiario, Mapa y Logros viven cada uno en su propio apartado a pantalla completa horizontal, con «← Volver al juego»
