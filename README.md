@@ -59,3 +59,11 @@ El diseño completo de enemigos por zona está en [BESTIARIO.md](BESTIARIO.md).
 - **6 skins desbloqueables del héroe**: Caballero, Mago Estelar, Pícaro, Paladín Dorado, Corrupto y Ultra Mega Galáctico, elegibles en Equipo y guardadas en la partida
 - **Animaciones tipo pincelada, no de sticker**: anticipación, squash & stretch, arco de tajo con estela luminosa, carga mágica orbital, proyectil con estela, anillo de impacto, retroceso inclinado e idle con respiración, rebote y flotación por especie
 - **Fondo propio para cada zona**: las 10 zonas tienen su fondo panorámico en capas con parallax y partículas ambientales, de las criptas de las Catacumbas al Corazón del Abismo latiendo
+
+## Novedades: pantalla completa, 138 skins y objetos con diseño propio
+
+- **Horizontal a pantalla completa de verdad**: si el teléfono está en vertical, el juego se gira solo dentro de la pantalla y ocupa todo el espacio sin franjas; el botón «⛶ Pantalla completa» intenta además bloquear la pantalla en horizontal cuando el navegador lo permite
+- **138 skins del héroe**: demonios, ángeles, dioses, caballeros, magos, sombras, bestias, no-muertos, elementales, leyendas, futuro y cósmicos, con galería, buscador, filtros por familia y rareza y contador de colección
+- Las skins se consiguen subiendo de nivel, bajando pisos, venciendo mini jefes y jefes, juntando almas o comprándolas con oro
+- **Nuevas ranuras de escudo y anillo**, además de arma, armadura y accesorio
+- **Cada objeto con diseño propio** según su forma, nivel/rareza/material y habilidad/elemento: fuego con llamas, hielo con cristales, rayo con chispas, sagrado con halo, oscuro, cósmico… y el equipo se ve puesto en el héroe en combate
