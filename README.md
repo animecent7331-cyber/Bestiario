@@ -32,3 +32,13 @@ Llevas un **Bestiario** que se completa al derrotar o estudiar enemigos. Complet
 10. El Corazón del Abismo (pisos 91–100)
 
 El diseño completo de enemigos por zona está en [BESTIARIO.md](BESTIARIO.md).
+
+## Novedades: versión mejorada
+
+- **10 jefes de zona**, uno cada 10 pisos, del Rey Esqueleto al Ángel Caído del piso 100, con ataque especial, furia al bajar de media vida y botín épico/legendario garantizado
+- **Equipo e inventario**: armas, armaduras y accesorios de rareza común, raro, épico y legendario que se equipan para subir ataque, defensa, vida y maná
+- **Tienda del desterrado**: gastar el oro en equipo, pociones y descanso, con mercancía que mejora según tu piso
+- **5 habilidades del jugador**: Golpe Brutal, Torbellino, Curación, Escudo Arcano y Juicio Final, con maná y enfriamiento
+- **16 logros** y estadísticas completas
+- Críticos con partículas, sacudida de pantalla, partículas ambientales por zona, pantalla de victoria de jefe y sonidos retro con botón de silencio
+- El Bestiario creció a **131 especies** incluyendo a los jefes
