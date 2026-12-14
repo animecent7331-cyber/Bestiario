@@ -1,10 +1,10 @@
-# Bestiario
+# Abismo Eterno
 
-Juego de mazmorras 2D pixel-art creado por Harold.
+Juego de mazmorras 2D pixel-art de fantasía oscura creado por Harold.
 
 ## De qué trata
 
-Una mazmorra de **100 pisos** dividida en **10 zonas**. En cada piso te enfrentas a grupos de enemigos que pelean con tácticas: unos curan, otros protegen y otros atacan desde lejos.
+Una mazmorra de **500 pisos** dividida en **50 zonas y 5 actos**, con **110 jefes** y **100 mini jefes**. En cada piso te enfrentas a grupos de enemigos que pelean con tácticas y habilidades propias: unos curan, otros protegen, otros atacan desde lejos y los jefes cargan una súper habilidad devastadora.
 
 Llevas un **Bestiario** que se completa al derrotar o estudiar enemigos. Completar la ficha de una especie te da un bono de daño permanente contra esa especie.
 
@@ -73,3 +73,13 @@ El diseño completo de enemigos por zona está en [BESTIARIO.md](BESTIARIO.md).
 - Arreglados la pantalla en negro y el congelamiento al ampliar: se eliminó la pantalla completa nativa y el bloqueo de orientación, el juego solo rota cuando el teléfono está en vertical y la distribución de combate quedó por zonas, con el héroe grande a la izquierda parado sobre el suelo de la zona, enemigos separados a la derecha, centro despejado y habilidades en su franja inferior
 - **Pantalla principal limpia**: solo HUD esencial, arena y acciones de combate, con botón «☰ Menú»
 - Equipamiento, Skins, Tienda, Almas, Bestiario, Mapa y Logros viven cada uno en su propio apartado a pantalla completa horizontal, con «← Volver al juego»
+
+## Novedades: Abismo Eterno, 500 pisos
+
+- **Nuevo nombre e icono épico**: el juego ahora es **ABISMO ETERNO · 500 pisos**, con emblema de caballero oscuro frente a un demonio colosal; Bestiario queda como el libro de enemigos dentro del juego
+- **Estilo maduro de fantasía oscura**: héroe esbelto y serio, enemigos amenazantes con colmillos, cicatrices y ojos brillantes, fondos oscuros con eclipse en zonas profundas, nada infantil
+- **500 pisos en 50 zonas y 5 actos**, con **110 jefes** (cada 5 pisos más 10 secretos) y **100 mini jefes**, mapa por actos con salto a piso desbloqueado
+- **Habilidades propias** para cada enemigo, con habilidad especial y **SÚPER telegrafiada con barra de carga** para mini jefes y jefes, y furia visible al bajar de media vida
+- **Equipo con nivel de dificultad** visible y nivel requerido para equipar: lo común es fácil y lo legendario/Ultra Mega Galáctico cuesta mucho conseguirlo
+- Mejoras de dirección de arte: cinemática de entrada de jefe, luz de antorcha, niebla, efectos retro con interruptor, eventos y modificadores de piso con cofre secreto, y música que se oscurece por acto
+- Revisión completa del juego en 3 pasadas (flujo principal, apartados y casos borde) corrigiendo los bugs encontrados
