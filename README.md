@@ -83,3 +83,33 @@ El diseño completo de enemigos por zona está en [BESTIARIO.md](BESTIARIO.md).
 - **Equipo con nivel de dificultad** visible y nivel requerido para equipar: lo común es fácil y lo legendario/Ultra Mega Galáctico cuesta mucho conseguirlo
 - Mejoras de dirección de arte: cinemática de entrada de jefe, luz de antorcha, niebla, efectos retro con interruptor, eventos y modificadores de piso con cofre secreto, y música que se oscurece por acto
 - Revisión completa del juego en 3 pasadas (flujo principal, apartados y casos borde) corrigiendo los bugs encontrados
+
+## Novedades: caballero, monstruos, clases y equipo de 3
+
+- **Caballero fiel a la imagen de referencia de Harold**: armadura de placas plateada, yelmo con visera, penacho y capa rojos y escudo con cruz dorada, con animaciones de reposo, ataque, daño y muerte; la armadura, el arma y el escudo cambian de aspecto según el equipo puesto, y las 138 skins son variantes de ese caballero
+- **Jefes, mini jefes y enemigos creados desde la lámina de 100 mini jefes de Harold**, con jefes colosales y enemigos normales de las filas inferiores de la lámina
+- **Animaciones en todos los enemigos**: reposo, ataque, daño y muerte propios por especie, especiales y súper animados en jefes y mini jefes, y caballero más fluido con estela de capa
+- **Arena a pantalla completa**: el combate ocupa el 100% del ancho y alto, borde a borde, y todos los botones viven en un dock vertical semitransparente en el borde derecho, con Magia y Habilidades como paneles flotantes desde ese lado, para no cortar la visión
+- **Jefes y mini jefes más duros**: más vida y daño, atacan cada turno con especial, súper y furia, y todos miran de frente al caballero, ninguno de espaldas
+- **10 clases** guiadas por la imagen de Harold: Guerrero, Mago, Arquero, Pícaro, Clérigo, Necromante, Berserker, Ninja, Druida y Paladín, cada una con sus armas, armaduras, 5 habilidades propias y una pasiva
+- **Equipo de 3 personajes** de clases distintas a la vez, en formación frente/medio/atrás, actuando por turnos con las habilidades de su clase y equipo propio por personaje; la sección Clases permite formar el trío
+- Rendimiento mejorado y equipo anclado a un cuerpo completo bajo la armadura, sin piezas flotantes
+
+## Novedades: skins por clase, habilidades insignia y diálogos
+
+- **253 skins en total, con colección propia para cada clase**: Guerrero 60, Mago 31, Necromante 27, Clérigo 21, Druida 21, Pícaro 20, Berserker 20, Ninja 19, Paladín 18 y Arquero 16. Cada personaje guarda su skin por separado y la muestra en combate con su aura y anillo animados, fundida con la armadura puesta
+- **Animaciones propias por clase**: cada clase ataca y usa sus habilidades con gestos, estelas e impactos distintos, con auras vivas, capas, penachos y túnicas en movimiento y anillos girando bajo los pies incluso en reposo
+- **Habilidades insignia de cada clase**: Carga Heroica (Guerrero), Tormenta Arcana (Mago), Disparo Letal (Arquero), Sombra Mortal (Pícaro), Bendición Divina (Clérigo), Resurrección (Necromante), Furia Salvaje (Berserker), Técnica Sombría (Ninja), Raíces Vivas (Druida) y Aura Sagrada (Paladín), además de sus paneles propios (Artes de guerra, Magia, Plegarias…)
+- **Diálogos**: los jefes insultan al trío y cada clase responde según su personalidad; el trío también habla entre sí, y algunos mini jefes especiales tienen diálogo propio
+- **Enemigos que pegan de verdad**: la mitigación de defensa es por porcentaje, así que los golpes enemigos ya no se quedan en 1 PV, y la fase enemiga se ve separada después del turno del trío
+- **Tríos recomendados**: la sección Clases sugiere tríos comparables por frente/medio/atrás con explicación de sinergias, y puedes guardar el trío que elijas
+- **IA enemiga por profundidad**: dificultad Aprendiz, Normal, Difícil, Muy difícil, Pesadilla e Infierno-Abismo según el piso, con enemigos que coordinan a quién atacan y jefes que administran su especial y su súper
+- Optimización anti-lag con modo de rendimiento automático o manual, y descenso automático al siguiente piso al limpiarlo (se puede desactivar)
+
+## Novedades: mundo abierto caminable
+
+- **Cada piso se explora caminando**: los 500 pisos se generan distintos (8 distribuciones, con cofres, altares, fuentes, trampas y secretos según la zona) y caminas con tu trío usando joystick o tocando el lugar al que quieres ir, con cámara que te sigue y minimapa
+- **Amigos en el camino**: personajes con diálogos, consejos, regalos y misiones cortas con recompensa, además de mercaderes que venden pociones, descanso y un objeto sorpresa
+- **Enemigos patrullando**: al tocarte abren el combate por turnos de siempre; al ganar regresas al mismo punto del piso y la escalera se abre
+- **Reglas del código de Harold como base de la exploración**: dificultad = piso × 10, sus enemigos (Slime, Goblin, Esqueleto, Murciélago, Orco, Lobo oscuro, Golem, Demonio, Dragón y Rey demonio) patrullando según la profundidad, jefe cada 5 pisos y JEFE MAYOR cada 10, sus tesoros en los cofres (Poción de vida, Espada de hierro, Armadura antigua, Anillo mágico, Gema legendaria, Espada del dragón y Armadura celestial), oro que escala con el piso, poción usable caminando, opción de huir de vuelta a la exploración, bono de nivel cada 3 pisos desbloqueados y el mensaje «¡FELICIDADES! ¡CONQUISTASTE LOS 500 PISOS!» al conquistar el abismo
+- Rendimiento de exploración: el mundo se pinta una sola vez por piso y caminar no re-renderiza la interfaz, para que moverse y pelear no se trabe
